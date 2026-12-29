@@ -123,13 +123,13 @@ issue, чат или заявка.
 
 |Название | Monica |
 |:----------------|:--------------|
-|**Скриншот** | <a href="https://beta.monicahq.com" target="_blank"><img width="200px" height="100px" src="./projects/monica/assets/monica.png"></a> <a href="https://beta.monicahq.com" target="_blank"><img width="200px" height="100px" src="./projects/monica/assets/monica-2.png"></a> |
+|**Скриншот** | <a href="https://monicahq.com/" target="_blank"><img width="200px" height="100px" src="./projects/monica/assets/monica.png"></a> <a href="https://monicahq.com/" target="_blank"><img width="200px" height="100px" src="./projects/monica/assets/monica-2.png"></a> |
 |**Краткое описание** | Monica — это веб-приложение для документирования вашей жизни и организации взаимодействий с семьей и друзьями, которое функционирует как система управления личными отношениями (PRM). Оно помогает пользователям отслеживать важные моменты и детали о близких людях
 |**Технологии** | PHP, Laravel, Vue.js, Docker |
 |**Основной язык общения** | английский |
 |**Регион** | Мир |
 |**Как участвовать** | Чтобы принять участие в разработке проекта, изучите существующие [задачи](https://github.com/monicahq/monica/issues) или создайте новый issue, обсудите свои идеи с командой, а затем напишите код и отправьте pull request. Для новых участников проекта есть задачи, помеченные тегом *good first issue*|
-|**Ссылки** | [Сайт](https://beta.monicahq.com) </br> [Подробнее](/projects/monica/README.md)|
+|**Ссылки** | [Сайт](https://monicahq.com/) </br> [Подробнее](/projects/monica/README.md)|
 
 ---
 

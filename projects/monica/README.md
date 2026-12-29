@@ -20,7 +20,7 @@ Monica не является социальной сетью и не предн�
 
 ## Ссылки
 
-* [Инструкция для участников проекта](https://docs.monicahq.com/developers/contribution-guide)
-* [Сайт](https://beta.monicahq.com/)
+* [Инструкция для участников проекта](https://www.monicahq.com/en/contribute/)
+* [Сайт](https://monicahq.com/)
 * [Исходный код](https://github.com/monicahq/monica)
 * [Задачи](https://github.com/monicahq/monica/issues)

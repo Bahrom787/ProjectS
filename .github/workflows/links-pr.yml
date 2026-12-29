@@ -1,0 +1,23 @@
+name: Links in pull request
+
+# Еженедельную проверку с отчётом в issue делает links.yml, здесь только проверка до слияния.
+on:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  linkChecker:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: lycheeverse/lychee-action@v2
+        with:
+          args: >-
+            --no-progress --root-dir "$GITHUB_WORKSPACE"
+            --accept 200,206,403,429 --max-retries 3 --timeout 30
+            --user-agent "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/126.0 Safari/537.36"
+            .
+          fail: true
